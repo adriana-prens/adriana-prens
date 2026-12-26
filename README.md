@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png.png" alt="Adriana Prens - Data Science and AI" width="100%">
+</p>
 # Adriana Prens
 
 ### Senior Data Scientist | Lead Machine Learning Engineer | Applied AI
