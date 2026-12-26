@@ -1,140 +1,177 @@
-<!-- PROFILE BANNER -->
-<p align="center">
+ <p align="center">
   <img src="./github-banner.png" alt="Adriana Prens | GenAI Engineer | Applied AI" width="100%">
 </p>
 
 # Adriana Prens
 
-### GenAI Engineer | Applied AI | Machine Learning
+### GenAI Engineer · Applied AI · Machine Learning
 
-*Turning Data into Intelligent Solutions.*
+**Turning Data into Intelligent Solutions.**
 
----
+I design and develop **end-to-end Machine Learning and Generative AI solutions** that transform business challenges into intelligent applications, actionable insights, and competitive advantages.
 
-## 🚀 What I Build
+With **11+ years of professional experience**, I combine Data Science, Machine Learning, AI engineering, and business understanding to create technology-driven solutions that help organizations innovate, operate smarter, and make better decisions.
 
-I build intelligent solutions that connect **Generative AI, Machine Learning, and business needs**.
-
-With more than **11 years of professional experience**, I bring together technical expertise, analytical thinking, and business understanding to turn complex challenges into practical technology solutions.
-
-My current focus is building GenAI applications that help organizations unlock their knowledge, improve access to information, and create smarter workflows.
-
-From enterprise RAG systems to predictive machine learning, I focus on one question:
-
-**How can we use technology to solve a real business problem?**
+My approach brings together technical depth and business vision: identifying opportunities, choosing the right technologies, engineering complete solutions, and translating innovation into practical value.
 
 ---
 
-## 💡 Projects I've Built
+## 🚀 WHAT I BUILD
 
-Explore the projects below to see how I approach real-world challenges, design technical solutions, and put AI concepts into practice.
+I build intelligent applications that help businesses move beyond traditional processes and unlock new possibilities through data and AI.
 
-### 🤖 01. Enterprise GenAI & RAG
+From predictive systems to Generative AI applications, I focus on the complete solution: understanding the business challenge, engineering the data, designing the architecture, developing and evaluating models, and integrating intelligent capabilities into applications and business workflows.
+
+**I don't just build models. I engineer intelligent solutions that give businesses a competitive edge.**
+
+- 🧠 **Predictive Intelligence** — Applications that forecast demand, anticipate risks, identify patterns, and turn historical data into forward-looking business decisions.
+- ✨ **Generative AI Applications** — Intelligent assistants that connect organizational knowledge with Large Language Models, making information easier to access and use.
+- 📊 **Machine Learning Solutions** — End-to-end predictive systems that transform raw data into actionable intelligence.
+- ⚡ **AI-Powered Automation** — Intelligent workflows that streamline knowledge-intensive tasks and improve how teams interact with information.
+- 🔧 **Applied AI Engineering** — Solutions integrating data pipelines, models, APIs, retrieval systems, evaluation, and application workflows.
+
+## 🧭 EXPLORE MY WORK
+
+| | |
+|---|---|
+| 🚀 [What I Build](#-what-i-build) | 💡 [Projects I've Built](#-projects-ive-built) |
+| ⚡ [Technology & Competitive Edge](#-technology-that-creates-a-competitive-edge) | 🛠️ [My Technology Stack](#️-my-technology-stack) |
+| ⚙️ [End-to-End Approach](#️-my-end-to-end-approach) | 🤝 [Let's Connect](#-lets-connect) |
+
+---
+
+## 💡 PROJECTS I'VE BUILT
+
+My projects demonstrate how I approach real-world business challenges through Data Science, Machine Learning, and Generative AI.
+
+Each project connects a business need with an intelligent application, highlighting its purpose, engineering approach, and underlying technologies.
+
+### 🧠 01 · ENTERPRISE GENAI & RAG
 
 **Your organization's knowledge. One intelligent conversation away.**
 
-What if your team could ask questions about company documents and receive relevant, context-aware answers instead of spending hours searching for information?
+Imagine an application that allows employees to ask questions in natural language and receive relevant answers grounded in their organization's own documents and knowledge.
 
-That's what this project explores: an enterprise-oriented RAG application that connects Large Language Models with trusted knowledge sources.
+This project explores an enterprise-oriented **Retrieval-Augmented Generation (RAG)** application that connects trusted information sources with Large Language Models. It demonstrates how organizations can make internal knowledge more accessible while grounding AI-generated responses in relevant retrieved content.
 
-**What I built and explored:**
-- Document ingestion and processing pipelines
-- Text chunking and embedding generation
-- Semantic search and information retrieval
-- LLM-powered question answering
-- Context-grounded responses
-- Retrieval and answer evaluation
+**🎯 Business opportunity**
 
-**Technology used:** Python · LLMs · RAG · Embeddings · Semantic Search
+- 🔎 Make organizational knowledge easier to search and retrieve.
+- 📚 Transform information distributed across documents into searchable knowledge.
+- 💬 Provide context-aware answers through an LLM.
+- 🏢 Establish a foundation for intelligent enterprise knowledge applications.
 
-**→ [Explore the Enterprise GenAI & RAG project](./02-enterprise-genai-rag)**
+**⚙️ Engineering focus**
 
----
+Document ingestion · Text processing · Chunking · Embeddings · Semantic retrieval · Context construction · LLM-based question answering
 
-### 📊 02. Retail Demand Forecasting
-
-**Predict demand. Plan smarter. Make better business decisions.**
-
-Businesses don't have to rely only on historical reports to plan for tomorrow. Machine learning can help identify demand patterns and anticipate future needs.
-
-This project explores how retail data and predictive modeling can support demand forecasting, inventory planning, and operational decisions.
-
-**What I built and explored:**
-- Exploratory data analysis
-- Time-series patterns and seasonality
-- Feature engineering
-- Demand forecasting approaches
-- Model evaluation and business interpretation
-
-**Technology used:** Python · Pandas · NumPy · Scikit-learn
-
-**→ [Explore Retail Demand Forecasting](./01-retail-demand-forecasting)**
+**🔗 Explore the project:** [Enterprise GenAI & RAG](./02-enterprise-genai-rag)
 
 ---
 
-### 💳 03. Credit Risk & Fraud Analytics
+### 📈 02 · RETAIL DEMAND FORECASTING
 
-**Identify risk patterns. Turn financial data into better decisions.**
+**Predict demand. Make smarter inventory decisions.**
 
-How can machine learning help identify potentially risky transactions and support more informed financial decisions?
+Imagine an application that helps a retailer anticipate product demand, identify sales patterns, and make more informed inventory decisions.
 
-This project explores predictive approaches to credit risk assessment and fraud detection, with attention to model interpretability and imbalanced datasets.
+This project applies Data Science and Machine Learning techniques to historical retail data to identify demand patterns and develop forecasting approaches that can support inventory planning and operational decisions.
 
-**What I explore:**
-- Risk classification
-- Fraud detection approaches
-- Imbalanced data analysis
-- Predictive modeling
-- Model interpretability
+**🎯 Business opportunity**
 
-**Technology focus:** Python · SQL · Machine Learning · Classification
+- 📦 Anticipate future product demand.
+- 📊 Identify trends and patterns in historical sales.
+- 🎯 Support inventory planning and resource allocation.
+- 💡 Improve decision-making through predictive insights.
 
----
+**⚙️ Engineering focus**
 
-## 🛠️ Technology I Use
+Exploratory Data Analysis · Data preparation · Feature engineering · Time-series analysis · Predictive modeling · Model evaluation
 
-The tools below represent the technologies I work with and explore across Data Science, Machine Learning, and Generative AI.
-
-### Programming & Data Engineering
-`Python` `SQL` `Pandas` `NumPy`
-
-### Machine Learning
-`Scikit-learn` `TensorFlow` `PyTorch` `XGBoost`
-
-### Generative AI & LLM Engineering
-`LLMs` `RAG` `OpenAI` `Hugging Face` `LangChain` `Embeddings` `Vector Search`
-
-### Development & Engineering Tools
-`Git` `GitHub` `VS Code` `Jupyter Notebook`
+**🔗 Explore the project:** [Retail Demand Forecasting](./01-retail-demand-forecasting)
 
 ---
 
-## ⚙️ How I Build
+## ⚡ TECHNOLOGY THAT CREATES A COMPETITIVE EDGE
 
-I believe great AI engineering starts with understanding the problem.
+The right technology can change how a business operates, competes, and grows.
 
-My approach combines:
+I focus on selecting and combining modern technologies to solve specific problems—not adopting tools simply because they are trending.
 
-- **Business understanding:** Identify the challenge and define the value a solution should deliver.
-- **Technical design:** Select the right models, frameworks, architecture, and data strategy.
-- **Engineering:** Build structured, maintainable, and reproducible workflows.
-- **Evaluation:** Test results, assess limitations, and improve reliability.
-- **Impact:** Connect technical outcomes to practical business applications.
+| Technology | Business advantage |
+|---|---|
+| 🧠 **Generative AI & LLMs** | Intelligent assistants, knowledge access, content generation, and AI-powered applications |
+| 🔎 **RAG & Semantic Search** | Enterprise knowledge retrieval, document intelligence, and context-grounded responses |
+| 📊 **Machine Learning** | Predictive modeling, classification, forecasting, and pattern recognition |
+| 🤖 **Agentic AI** | Intelligent agents and multi-step workflows that can coordinate tasks and use tools |
+| 🔬 **Data Science & Engineering** | Data preparation, feature engineering, analytical pipelines, and decision intelligence |
+| 🔗 **AI Application Engineering** | APIs, application integration, evaluation, and deployment-oriented architecture |
 
-For GenAI systems, I pay particular attention to retrieval quality, contextual relevance, response reliability, and the experience of the people using the application.
-
-**I don't build AI just to demonstrate technology. I build it to make technology useful.**
+**Technology is the enabler. Business value is the objective.**
 
 ---
 
-## 🤝 Let's Connect!
+## 🛠️ MY TECHNOLOGY STACK
 
-Interested in building intelligent applications, exploring enterprise GenAI, or turning a business challenge into an AI solution?
+**Programming & Data**
 
-I'd love to connect with professionals, technology leaders, and organizations working on meaningful AI initiatives.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-- **LinkedIn:** [Let's connect professionally](https://www.linkedin.com/in/adriana-prens/)
-- **GitHub:** [Explore my projects](https://github.com/adriana-prens/)
+**Machine Learning & Analytics**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=flat-square)
+![Predictive Modeling](https://img.shields.io/badge/Predictive_Modeling-0EA5E9?style=flat-square)
+![Forecasting](https://img.shields.io/badge/Forecasting-0891B2?style=flat-square)
+![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-475569?style=flat-square)
+
+**Generative AI & Intelligent Systems**
+
+![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-8B5CF6?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-9333EA?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-A855F7?style=flat-square)
+
+**Development & Engineering**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+---
+
+## ⚙️ MY END-TO-END APPROACH
+
+I approach Machine Learning and AI as complete engineering solutions—not isolated models or disconnected experiments.
+
+| Stage | What I deliver |
+|---|---|
+| **01 · Business Understanding** | Define the challenge, objectives, users, constraints, and expected outcomes. |
+| **02 · Data Engineering** | Collect, explore, clean, transform, and validate relevant data. |
+| **03 · Architecture & Design** | Select appropriate algorithms, models, architectures, and technologies. |
+| **04 · Development** | Engineer data workflows, Machine Learning models, or Generative AI applications. |
+| **05 · Evaluation** | Assess model performance, retrieval quality, reliability, and business alignment. |
+| **06 · Integration** | Connect the solution to applications, APIs, and operational workflows. |
+| **07 · Optimization** | Monitor performance, address limitations, and continuously improve the solution. |
+
+**The objective is not simply to build a model. It is to engineer a solution that works, can be evaluated, and creates measurable business value.**
+
+---
+
+## 🤝 LET'S CONNECT
+
+I am interested in collaborating with organizations, AI leaders, engineering teams, and professionals who see technology as a strategic business advantage.
+
+Whether the opportunity involves building predictive applications, developing enterprise AI solutions, modernizing analytical processes, or taking an idea from concept to a complete Machine Learning application, I bring a combination of analytical expertise, engineering perspective, and business understanding.
+
+**Let's turn your business challenges into intelligent solutions—and your data into a competitive advantage.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adriana-prens) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
 
 **Have a challenge worth solving? Let's build something intelligent.**
 
