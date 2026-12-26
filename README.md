@@ -1,4 +1,4 @@
-![Adriana Prens - Data Science and AI](./github-banner.png.png)
+![Adriana Prens - Data Science and AI](./github-banner.png)
 
 # Adriana Prens
 
