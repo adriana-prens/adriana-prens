@@ -1,181 +1,140 @@
-![Adriana Prens - Data Science and AI](./github-banner.png)
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="./github-banner.png" alt="Adriana Prens | GenAI Engineer | Applied AI" width="100%">
+</p>
 
 # Adriana Prens
 
-**Senior Data Scientist | Lead Machine Learning Engineer | Applied AI**
+### GenAI Engineer | Applied AI | Machine Learning
 
 *Turning Data into Intelligent Solutions.*
 
-I help organizations transform complex data into actionable intelligence, develop intelligent solutions, and create measurable business value.
+---
 
-I combine Data Science, Machine Learning, Generative AI, and business understanding to turn technical opportunities into practical solutions.
+## 🚀 What I Build
+
+I build intelligent solutions that connect **Generative AI, Machine Learning, and business needs**.
+
+With more than **11 years of professional experience**, I bring together technical expertise, analytical thinking, and business understanding to turn complex challenges into practical technology solutions.
+
+My current focus is building GenAI applications that help organizations unlock their knowledge, improve access to information, and create smarter workflows.
+
+From enterprise RAG systems to predictive machine learning, I focus on one question:
+
+**How can we use technology to solve a real business problem?**
 
 ---
 
-## 👩‍💻 Professional Profile
+## 💡 Projects I've Built
 
-My work focuses on connecting advanced analytics and AI with real business challenges.
+Explore the projects below to see how I approach real-world challenges, design technical solutions, and put AI concepts into practice.
 
-I bring value through:
+### 🤖 01. Enterprise GenAI & RAG
 
-- **Business Intelligence:** Turning complex datasets into actionable insights.
-- **Predictive Analytics:** Developing models that support planning and decision-making.
-- **Artificial Intelligence:** Applying Generative AI to practical business use cases.
-- **Machine Learning:** Building predictive solutions using sound analytical methods.
-- **Technical Leadership:** Connecting business requirements with technology and execution.
+**Your organization's knowledge. One intelligent conversation away.**
 
-## 🔍 Core Areas of Expertise
+What if your team could ask questions about company documents and receive relevant, context-aware answers instead of spending hours searching for information?
 
-### 📊 Data Science & Analytics
-- Exploratory Data Analysis (EDA)
-- Statistical analysis and hypothesis testing
-- Data preparation and feature engineering
-- Data visualization and storytelling
-- Business performance analysis
+That's what this project explores: an enterprise-oriented RAG application that connects Large Language Models with trusted knowledge sources.
 
-### 🧠 Machine Learning
-- Supervised and unsupervised learning
-- Classification and regression
+**What I built and explored:**
+- Document ingestion and processing pipelines
+- Text chunking and embedding generation
+- Semantic search and information retrieval
+- LLM-powered question answering
+- Context-grounded responses
+- Retrieval and answer evaluation
+
+**Technology used:** Python · LLMs · RAG · Embeddings · Semantic Search
+
+**→ [Explore the Enterprise GenAI & RAG project](./02-enterprise-genai-rag)**
+
+---
+
+### 📊 02. Retail Demand Forecasting
+
+**Predict demand. Plan smarter. Make better business decisions.**
+
+Businesses don't have to rely only on historical reports to plan for tomorrow. Machine learning can help identify demand patterns and anticipate future needs.
+
+This project explores how retail data and predictive modeling can support demand forecasting, inventory planning, and operational decisions.
+
+**What I built and explored:**
+- Exploratory data analysis
+- Time-series patterns and seasonality
+- Feature engineering
+- Demand forecasting approaches
+- Model evaluation and business interpretation
+
+**Technology used:** Python · Pandas · NumPy · Scikit-learn
+
+**→ [Explore Retail Demand Forecasting](./01-retail-demand-forecasting)**
+
+---
+
+### 💳 03. Credit Risk & Fraud Analytics
+
+**Identify risk patterns. Turn financial data into better decisions.**
+
+How can machine learning help identify potentially risky transactions and support more informed financial decisions?
+
+This project explores predictive approaches to credit risk assessment and fraud detection, with attention to model interpretability and imbalanced datasets.
+
+**What I explore:**
+- Risk classification
+- Fraud detection approaches
+- Imbalanced data analysis
 - Predictive modeling
-- Model evaluation and optimization
-- Time-series forecasting
+- Model interpretability
 
-### 🤖 Generative AI & LLMs
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Prompt engineering
-- Context-aware AI applications
-- Enterprise AI use cases
-
-### ⚙️ Machine Learning Engineering
-- Python-based development
-- Data processing and preparation
-- Reproducible ML workflows
-- Model development and evaluation
-- Application and pipeline development
-
-### 📈 Business Intelligence & Strategy
-- Data-driven decision-making
-- KPI development and analysis
-- Business problem-solving
-- Operational and strategic insights
-- Translating technical results into business value
+**Technology focus:** Python · SQL · Machine Learning · Classification
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technology I Use
 
-**Programming & Data**
+The tools below represent the technologies I work with and explore across Data Science, Machine Learning, and Generative AI.
 
-- Python · SQL · Pandas · NumPy
+### Programming & Data Engineering
+`Python` `SQL` `Pandas` `NumPy`
 
-**Machine Learning & Analytics**
+### Machine Learning
+`Scikit-learn` `TensorFlow` `PyTorch` `XGBoost`
 
-- Scikit-learn · Statistical Modeling · Predictive Analytics
+### Generative AI & LLM Engineering
+`LLMs` `RAG` `OpenAI` `Hugging Face` `LangChain` `Embeddings` `Vector Search`
 
-**Generative AI**
-
-- LLMs · RAG · Prompt Engineering
-
-**Development Tools**
-
-- Git · GitHub · VS Code · Jupyter Notebook
-
-*Technologies are progressively demonstrated through the portfolio projects.*
+### Development & Engineering Tools
+`Git` `GitHub` `VS Code` `Jupyter Notebook`
 
 ---
 
-## 🚀 Featured Projects
+## ⚙️ How I Build
 
-### 01 | Enterprise Generative AI & RAG
+I believe great AI engineering starts with understanding the problem.
 
-<badge color="success">In Progress</badge>
+My approach combines:
 
-**Generative AI · LLMs · Retrieval-Augmented Generation**
+- **Business understanding:** Identify the challenge and define the value a solution should deliver.
+- **Technical design:** Select the right models, frameworks, architecture, and data strategy.
+- **Engineering:** Build structured, maintainable, and reproducible workflows.
+- **Evaluation:** Test results, assess limitations, and improve reliability.
+- **Impact:** Connect technical outcomes to practical business applications.
 
-Building an enterprise-oriented application that connects language models with organizational knowledge sources.
+For GenAI systems, I pay particular attention to retrieval quality, contextual relevance, response reliability, and the experience of the people using the application.
 
-**Key objectives**
-- Retrieve relevant information from knowledge sources.
-- Generate context-aware responses.
-- Improve information accessibility.
-- Explore practical enterprise AI applications.
-
-**Business value:** Make organizational knowledge easier to access and use.
-
-### 02 | Retail Demand Forecasting
-
-<badge color="success">In Progress</badge>
-
-**Data Science · Time Series · Predictive Analytics**
-
-Developing a forecasting solution to understand demand patterns and support smarter planning decisions.
-
-**Key objectives**
-- Analyze historical demand.
-- Identify trends and seasonality.
-- Develop forecasting models.
-- Support inventory and operational planning.
-
-**Business value:** Improve planning through data-driven demand insights.
-
-### 03 | Credit Risk & Fraud Analytics
-
-<badge color="warning">Planned</badge>
-
-**Machine Learning · Classification · Risk Analytics**
-
-Exploring predictive modeling approaches for financial risk assessment and fraud detection.
-
-**Key objectives**
-- Analyze financial and transactional data.
-- Identify relevant risk indicators.
-- Develop classification models.
-- Evaluate model performance and reliability.
-
-**Business value:** Support more informed risk assessment and decision-making.
+**I don't build AI just to demonstrate technology. I build it to make technology useful.**
 
 ---
 
-## 🎯 How I Create Business Value
+## 🤝 Let's Connect!
 
-I approach Data Science and AI as business capabilities, not just technical exercises.
+Interested in building intelligent applications, exploring enterprise GenAI, or turning a business challenge into an AI solution?
 
-- Understand the business challenge before selecting the technology.
-- Identify opportunities where data and AI can create value.
-- Build solutions grounded in reliable data and sound methodology.
-- Evaluate models using meaningful technical and business criteria.
-- Communicate insights clearly to technical and non-technical stakeholders.
+I'd love to connect with professionals, technology leaders, and organizations working on meaningful AI initiatives.
 
-**My objective is to bridge the gap between advanced technology and measurable business outcomes.**
+- **LinkedIn:** [Let's connect professionally](https://www.linkedin.com/in/adriana-prens/)
+- **GitHub:** [Explore my projects](https://github.com/adriana-prens/)
 
----
-
-## 🌎 Professional Opportunities
-
-Interested in contributing to organizations seeking innovation and business impact through Data Science and AI.
-
-**Target roles**
-- Senior Data Scientist
-- Lead Machine Learning Engineer
-- Applied AI Engineer
-- Generative AI Engineer
-- Data Science & AI Technical Lead
-
-**Location:** Colombia  
-**Work authorization:** U.S. Citizen — authorized to work in the United States  
-**Availability:** Open to remote opportunities and international collaboration.
-
----
-
-## 🤝 Let's Connect
-
-Interested in discussing Data Science, Machine Learning, Generative AI, or opportunities to create business value through intelligent technology?
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/adriana-prens/)
-- 💻 [GitHub Portfolio](https://github.com/adriana-prens)
-
-<p align="center">
-  <strong>Let's turn complex challenges into intelligent solutions.</strong>
-</p>
+**Have a challenge worth solving? Let's build something intelligent.**
 
